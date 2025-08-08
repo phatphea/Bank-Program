@@ -1,0 +1,11 @@
+<component name="libraryTable">
+  <library name="lombok">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/../../Library/lombok.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../../Library/postgresql-42.7.7.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../../Library/text-table-formatter-1.1.2.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
